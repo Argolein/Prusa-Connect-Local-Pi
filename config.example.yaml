@@ -1,0 +1,28 @@
+# Prusa Connect Local — example configuration
+#
+# After running ./install.sh, the real config is written to:
+#   ~/.local/share/prusa-connect-local/config.yaml
+#
+# This file is the template and is safe to commit.
+
+server:
+  host: "0.0.0.0"
+  port: 8082
+
+printer:
+  name: "Prusa CORE One"
+  host: ""                  # printer IP, e.g. "192.168.1.100" (HTTP, port 80)
+  username: "maker"
+  password: ""              # PrusaLink/WUI password — DO NOT commit a real value
+  timeout_seconds: 10
+
+camera:
+  # RTSP source URL. The backend transcodes RTSP -> HLS via ffmpeg on demand
+  # when a client opens the Camera page. Empty string disables the camera.
+  url: ""                   # e.g. "rtsp://<printer-ip>/live"
+  # Auto-stop the transcoder this many seconds after the last HLS request.
+  idle_timeout_seconds: 30
+
+polling:
+  # Dashboard /api/v1/status polling interval (seconds).
+  status_interval_seconds: 1.5

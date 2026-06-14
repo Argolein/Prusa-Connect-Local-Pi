@@ -1,0 +1,42 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+env/
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Node / Frontend (dist IS committed — see PLANS.md)
+node_modules/
+frontend/.vite/
+frontend/dist/.vite/
+*.tsbuildinfo
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editors
+.idea/
+.vscode/
+*.swp
+
+# Project-local
+config.yaml
+*.local.yaml
+secrets/
+CLAUDE.local.md
+
+# Reference screenshots — kept local only; not redistributed
+Prusa-Connect-Example-Pictures/
+
+# Runtime data (lives in ~/.local/share/prusa-connect-local on the Pi)
+data/
+cache/
